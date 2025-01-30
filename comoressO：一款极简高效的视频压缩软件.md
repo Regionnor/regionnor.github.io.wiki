@@ -21,7 +21,7 @@ CompressO可以大幅度减少视频体积，简单易用，完全离线运行�
 - [ ] 批量压缩
 
 # 下载
-[蓝奏云提取码6mi3](https://skyshenhua.lanzoue.com/b0016tuwwh)
+[蓝奏云：提取码6mi3](https://skyshenhua.lanzoue.com/b0016tuwwh)
 
 
 [Github原站](https://github.com/codeforreal1/compressO/releases)
